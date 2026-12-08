@@ -11,10 +11,12 @@ Catálogo de componentes nativos y animaciones.
 - Tailwind CSS 3.4.19
 - Expo Router 6.0.24
 - NativeWind 4.2.6
+- AsyncStorage
 
 ## Arquitectura
 
 - `constants/Routes.ts` alimenta el menú principal.
+- `ThemeChangerProvider` (en `app/_layout.tsx`) gestiona el tema con NativeWind y lo persiste en AsyncStorage (`selected-theme`).
 
 ### Estructura
 
@@ -24,6 +26,7 @@ Catálogo de componentes nativos y animaciones.
 | `presentation/` | Componentes temáticos, menú, imágenes |
 | `constants/` | Colores y rutas |
 | `hooks/` | Animación y tema |
+| `presentation/context/` | `ThemeChangerContext`: tema claro, oscuro o del sistema |
 
 ## Puesta en marcha
 
